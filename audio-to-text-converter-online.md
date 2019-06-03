@@ -1,0 +1,12 @@
+The Founders 
+Subodh Kumar, Sanjeev Kumar and Kishore Mundra, all from IIT-Kharagpur. Subodh, also a previous understudy of IIM-Bangalore, had earlier worked with overall associations Citigroup and Microsoft. Sanjeev has done his master's and doctorate from the University of California, San Diego. 
+
+The Idea 
+Right when Subodh returned to India in 2014 after 10 years or something to that effect, he expeditiously comprehended the necessity for a structure that could see [audio to text converter online](http://speechtotextsoftware.webgarden.com/) neighborhood language talks and convert them into substance. The favorable circumstances could be twofold. Introductory, a tremendous people with compelled or no data of English would feel that its easy to pass on over phones and educating stages. Second, it would help people who are not familiar with mobile phones (making in the vernacular is cumbersome even on PDAs with Indic supports). "My people have mobile phones, anyway they can't content me," says Subodh, elucidating the trigger. All these caused him to examine progressively about the talk affirmation development and the trio set up Liv Artificial Intelligence to address the torment centers. 
+
+ Technology and Growth 
+Following two years of expansive R&D, Liv.ai turned out with APIs (application programming interfaces) that can see nine essential Indian tongues similarly as English and convert the equal from talk to content. The development is starting at now used across over segments, inclu-ding web business, BFSI, buyer devices and applications, talk examination and apply self-sufficiency. Liv.ai is similarly wearing down substance to-talk change, generally called talk mix, and voice-shrewd devices/applications. The association says it is getting around two million API hits for every day and necessities corresponding it to 100 million preceding the present year's finished. 
+
+ Challenges 
+Tech behemoths, for instance, Amazon, Apple and Microsoft are in like manner betting on this development, anyway they generally base on English. In case they endeavor to tap the vernacular market in a noteworthy way - Amazon's Alexa is starting at now getting an Indian makeover and Siri could be straightaway - it will speak to a serious test. Also, it will be difficult to accumulate the huge proportion of data (consider all the language and phonetics assortments) which must be solidified to make the advancement as exact as could be normal the situation being what it is. 
+
